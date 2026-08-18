@@ -1,0 +1,22 @@
+h1,
+h2 {
+    color: #6D597A;
+}
+
+p {
+    color: #355070;
+}
+
+em,
+strong {
+    color: #E56B6F;
+}
+
+ol,
+ul {
+    color: #B56576;
+}
+
+#parrafo-especial {
+    color: #EAAC8B;
+}
